@@ -1,0 +1,90 @@
+.profile-container {
+  padding: 30px 40px;
+  color: #fff;
+
+  display: flex;              
+  flex-direction: column;     
+  justify-content: center;    
+  align-items: center;        
+  height: 100vh;              
+}
+
+.profile-card {
+  background: #161A2D;
+  padding: 25px;
+  border-radius: 16px;
+  width: 350px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  border: 1px solid #2A2F45;
+}
+
+.profile-title {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+
+.profile-info p {
+  margin: 10px 0;
+  font-size: 14px;
+  color: #8B94B2;
+}
+
+.profile-info strong {
+  color: #fff;
+}
+
+
+
+.profile-input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #2A2F45;
+  background: #0F1222;
+  color: #fff;
+  outline: none;
+  margin-bottom: 15px;
+}
+
+.profile-input::placeholder {
+  color: #6B7280;
+}
+
+.profile-btn {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-right: 10px;
+}
+
+.save-btn {
+  background: #6366F1;
+  color: #fff;
+}
+
+.save-btn:hover {
+  background: #4F46E5;
+}
+
+.cancel-btn {
+  background: #374151;
+  color: #fff;
+}
+
+.cancel-btn:hover {
+  background: #1F2937;
+}
+
+
+.edit-btn {
+  background: #10B981;
+  color: #fff;
+  margin-top: 10px;
+}
+
+.edit-btn:hover {
+  background: #059669;
+}

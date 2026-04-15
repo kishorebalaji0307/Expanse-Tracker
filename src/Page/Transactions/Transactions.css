@@ -1,0 +1,98 @@
+.board {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+
+
+.top-header {
+    margin-bottom: 20px;
+}
+
+
+.form-wrapper {
+    flex: 1; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.top-header h1 {
+    color: white;
+}
+
+.top-header p {
+    color: #8B94B2;
+}
+
+.transactions-container {
+    max-width: 500px;
+    background: #161A2D;
+    padding: 30px;
+    border-radius: 16px;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.type-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.type-btn {
+    flex: 1;
+    padding: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    border: 1px solid #2A2F45;
+    background: #0F1222;
+    color: #8B94B2;
+}
+
+.active-expense {
+    border: 2px solid #EC4899;
+    background: rgba(236, 72, 153, 0.1);
+    color: #EC4899;
+}
+
+.active-income {
+    border: 2px solid #10B981;
+    background: rgba(16, 185, 129, 0.1);
+    color: #10B981;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #8B94B2;
+    font-size: 14px;
+}
+
+.input-group input,
+.input-group select {
+    width: 100%;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #2A2F45;
+    background: #0F1222;
+    color: white;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.submit-btn {
+    margin-top: 10px;
+    padding: 15px;
+    background: #6366F1;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 16px;
+}
