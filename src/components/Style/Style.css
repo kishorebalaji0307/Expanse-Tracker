@@ -55,3 +55,30 @@
 .tx-amount.expense {
   color: #EC4899;
 }
+.tx-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.tx-actions button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  color: #8B94B2;
+  transition: 0.2s;
+}
+
+.tx-actions button:hover {
+  color: #fff;
+  transform: scale(1.2);
+}
+.tx-item input {
+  padding: 6px;
+  border-radius: 6px;
+  border: 1px solid #2A2F45;
+  background: #0F1222;
+  color: white;
+  margin-right: 8px;
+}

@@ -17,8 +17,8 @@ export default function Transactions() {
     const handleSubmit = (e) => {
         e.preventDefault();
 
-        if (!amount || amount <= 0 || !note) {
-            alert('Please enter a valid amount and note.');
+        if (!amount || amount <= 0 ) {
+            alert('Please enter a valid amount ');
             return;
         }
 

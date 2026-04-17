@@ -8,7 +8,7 @@
     justify-content: center;
     align-items: center;
     min-height: 100vh;
-    background: url("https://images.unsplash.com/photo-1508780709619-79562169bc64") no-repeat center center/cover;
+    background: url("https://images.unsplash.com/photo-1639322537228-f710d846310a") no-repeat center center/cover;
     font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
     padding: 20px;
     position: relative;
@@ -61,7 +61,7 @@
 
 .pro-form h3 {
     font-size: 28px;
-    color: #111827;
+    color: #f1f2f6;
     margin: 0 0 8px 0;
 }
 

@@ -8,9 +8,8 @@ export default function Layout() {
 
 const user = JSON.parse(localStorage.getItem("user"));
 const balance = localStorage.getItem("balance");
-
 const handleLogout = () => {
-  localStorage.clear();
+  localStorage.removeItem("user"); 
   navigate("/login");
 };
     return (

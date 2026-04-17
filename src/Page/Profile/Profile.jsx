@@ -8,9 +8,10 @@ export default function Profile() {
   const [fullName, setFullName] = useState(storedUser?.fullName || "");
   const [email, setEmail] = useState(storedUser?.email || "");
   const [password, setPassword] = useState(storedUser?.password || "");
+  const [profilePic, setProfilePic] = useState(storedUser?.profilePic || "");
 
   const handleSave = () => {
-    const updatedUser = { ...storedUser, fullName, email, password };
+const updatedUser = { ...storedUser, fullName, email, password, profilePic };
 
     localStorage.setItem("user", JSON.stringify(updatedUser));
 
@@ -27,7 +28,14 @@ export default function Profile() {
 
   return (
     <div className="profile-container">
-      <h2 className="profile-title">👤User Profile</h2>
+      <div className="profile-avatar-big">
+  {profilePic ? (
+    <img src={profilePic} alt="profile" />
+  ) : (
+    <span> USER PROFILE👤</span>
+  )}
+</div>
+
 
       <div className="profile-card">
         {isEditing ? (
@@ -55,6 +63,23 @@ export default function Profile() {
               placeholder="New Password"
               className="profile-input"
             />
+            <label className="upload-label">
+  📷 Change Profile Photo
+  <input
+    type="file"
+    accept="image/*"
+    onChange={(e) => {
+      const file = e.target.files[0];
+      const reader = new FileReader();
+
+      reader.onloadend = () => {
+        setProfilePic(reader.result);
+      };
+
+      if (file) reader.readAsDataURL(file);
+    }}
+  />
+</label>
 
             <button onClick={handleSave} className="profile-btn save-btn">
               Save
@@ -72,6 +97,7 @@ export default function Profile() {
             <p><strong>Name:</strong> {storedUser?.fullName}</p>
             <p><strong>Email:</strong> {storedUser?.email}</p>
             <p><strong>Password:</strong> ******</p>
+
 
             <button
               onClick={() => setIsEditing(true)}
